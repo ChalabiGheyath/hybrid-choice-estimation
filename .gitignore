@@ -1,0 +1,12 @@
+# survey data and anything built from it stay out of the repository
+survey/
+private/
+*.rds
+*.RData
+*.sav
+*.xlsx
+# R and editor files
+.Rhistory
+.Rproj.user/
+Rplots.pdf
+results/synthetic_simulation_*.csv

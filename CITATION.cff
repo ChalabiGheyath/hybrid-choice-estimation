@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the archived version below, and the paper once it is published."
+type: software
+title: 'Code and simulation results for "Plug-in or joint? Estimation targets and computational cost of hybrid choice models, with an application to working from home in Melbourne"'
+authors:
+  - family-names: Chalabi
+    given-names: Gheyath
+    affiliation: Swinburne University of Technology
+  - family-names: Dia
+    given-names: Hussein
+    affiliation: Swinburne University of Technology
+version: 1.0.0
+doi: 10.5281/zenodo.25546400
+keywords:
+  - hybrid choice model
+  - discrete choice
+  - latent variables
+  - travel behaviour
+  - working from home
