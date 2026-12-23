@@ -1,0 +1,211 @@
+condition,replication,route,accepted,estimation_cpu_s,covariance_cpu_s,total_cpu_s,total_elapsed_s
+moderate,1,"BHHH, then Newton",True,29.91,2.66,33.148,42.225
+moderate,1,"Newton, sequential start",True,36.37,2.63,39.464,44.24
+moderate,1,Trust-region Newton,True,23.5,1.83,25.674,29.549
+moderate,1,"Quasi-Newton, scaled, then Newton",True,32.17,1.68,34.225,38.38
+moderate,1,Plug-in,True,9.11,6.34,15.819,20.125
+moderate,1,"Newton, joint warm-up",True,26.38,2.13,28.962,34.566
+moderate,1,"Quasi-Newton, unscaled, then Newton",True,115.09,1.73,117.535,125.484
+strong,1,Trust-region Newton,True,28.72,1.96,31.204,35.985
+strong,1,Plug-in,True,10.19,6.92,17.514,22.022
+strong,1,"BHHH, then Newton",True,23.69,2.34,26.782,34.169
+strong,1,"Quasi-Newton, scaled, then Newton",True,68.54,2.61,71.71,78.3
+strong,1,"Quasi-Newton, unscaled, then Newton",True,155.01,3.3,158.951,167.55
+strong,1,"Newton, joint warm-up",True,41.25,3.63,45.624,52.783
+strong,1,"Newton, sequential start",True,45.05,3.08,48.734,54.884
+moderate_weak,1,Plug-in,True,20.1,11.01,31.61,37.618
+moderate_weak,1,"Newton, sequential start",True,42.23,3.13,45.845,53.282
+moderate_weak,1,"BHHH, then Newton",True,39.17,3.15,42.961,52.461
+moderate_weak,1,"Quasi-Newton, unscaled, then Newton",True,162.95,3.12,166.639,174.946
+moderate_weak,1,"Newton, joint warm-up",True,39.8,3.3,43.588,49.672
+moderate_weak,1,Trust-region Newton,True,38.24,3.11,41.84,47.859
+moderate_weak,1,"Quasi-Newton, scaled, then Newton",True,59.23,3.4,63.064,69.75
+moderate,2,Trust-region Newton,True,40.37,2.95,43.874,49.767
+moderate,2,"Quasi-Newton, scaled, then Newton",True,59.47,2.98,62.889,69.46
+moderate,2,"Newton, joint warm-up",True,38.46,2.82,42.007,47.973
+moderate,2,"BHHH, then Newton",True,33.06,2.75,36.217,42.525
+moderate,2,"Newton, sequential start",True,39.38,3.77,43.784,49.955
+moderate,2,"Quasi-Newton, unscaled, then Newton",True,140.76,2.56,144.013,151.634
+moderate,2,Plug-in,True,15.41,10.15,26.023,31.374
+strong,2,Plug-in,True,15.14,9.73,25.277,30.483
+strong,2,"Newton, sequential start",True,36.19,2.65,39.492,44.435
+strong,2,"BHHH, then Newton",True,32.19,2.76,35.34,41.026
+strong,2,"Quasi-Newton, scaled, then Newton",True,52.27,2.58,55.359,60.424
+strong,2,"Newton, joint warm-up",True,37.01,2.64,40.044,45.646
+strong,2,Trust-region Newton,True,36.12,2.78,39.328,44.938
+strong,2,"Quasi-Newton, unscaled, then Newton",True,128.35,3.12,132.061,137.675
+moderate_weak,2,"Quasi-Newton, scaled, then Newton",True,48.04,3.65,52.251,57.792
+moderate_weak,2,"Newton, joint warm-up",True,34.14,3.17,37.846,43.131
+moderate_weak,2,"BHHH, then Newton",True,30.14,2.82,33.366,38.606
+moderate_weak,2,Plug-in,True,16.11,8.93,25.651,31.278
+moderate_weak,2,"Newton, sequential start",True,34.27,3.0,37.705,43.42
+moderate_weak,2,"Quasi-Newton, unscaled, then Newton",True,135.69,2.55,138.728,145.102
+moderate_weak,2,Trust-region Newton,True,32.44,2.64,35.533,40.417
+moderate,3,"Newton, sequential start",True,38.53,2.49,41.542,46.95
+moderate,3,Plug-in,True,15.25,9.45,25.123,30.471
+moderate,3,"Newton, joint warm-up",True,35.68,2.39,38.487,43.029
+moderate,3,"Quasi-Newton, unscaled, then Newton",True,138.63,2.89,142.089,151.4
+moderate,3,Trust-region Newton,True,34.07,2.52,37.183,42.819
+moderate,3,"BHHH, then Newton",True,27.16,2.85,30.538,36.391
+moderate,3,"Quasi-Newton, scaled, then Newton",True,51.82,2.76,55.013,59.911
+strong,3,Plug-in,True,15.41,9.75,25.644,30.884
+strong,3,"Newton, joint warm-up",True,41.38,2.43,44.207,48.657
+strong,3,"Quasi-Newton, scaled, then Newton",True,53.99,2.72,57.087,62.009
+strong,3,"Newton, sequential start",True,37.58,2.56,40.607,45.536
+strong,3,"BHHH, then Newton",True,49.42,2.61,52.369,58.396
+strong,3,Trust-region Newton,True,36.15,3.42,40.192,48.222
+strong,3,"Quasi-Newton, unscaled, then Newton",True,146.36,2.61,149.669,158.408
+moderate_weak,3,"Quasi-Newton, scaled, then Newton",True,44.01,2.22,46.779,51.46
+moderate_weak,3,"Quasi-Newton, unscaled, then Newton",True,120.52,2.22,123.109,127.905
+moderate_weak,3,"BHHH, then Newton",True,26.76,2.39,29.701,35.083
+moderate_weak,3,"Newton, sequential start",True,31.48,2.38,34.277,39.105
+moderate_weak,3,"Newton, joint warm-up",True,30.42,2.74,33.569,38.108
+moderate_weak,3,Plug-in,True,14.54,9.35,24.314,29.459
+moderate_weak,3,Trust-region Newton,True,29.69,2.12,32.257,36.402
+moderate,4,"Quasi-Newton, scaled, then Newton",True,42.43,2.51,45.375,49.85
+moderate,4,"Newton, sequential start",True,32.84,3.09,36.282,39.918
+moderate,4,"BHHH, then Newton",True,21.07,1.58,23.164,27.167
+moderate,4,Trust-region Newton,True,22.14,1.78,24.438,29.461
+moderate,4,Plug-in,True,12.83,15.04,28.284,34.684
+moderate,4,"Quasi-Newton, unscaled, then Newton",True,141.69,2.93,145.12,152.331
+moderate,4,"Newton, joint warm-up",True,33.7,2.77,36.841,42.128
+strong,4,Trust-region Newton,True,31.8,2.45,34.692,40.518
+strong,4,"Quasi-Newton, unscaled, then Newton",True,101.96,2.7,105.126,111.749
+strong,4,"Newton, sequential start",True,33.34,2.9,36.684,41.733
+strong,4,"Newton, joint warm-up",True,35.66,3.06,39.193,44.136
+strong,4,Plug-in,True,16.52,10.95,27.856,33.29
+strong,4,"Quasi-Newton, scaled, then Newton",True,52.13,2.63,55.196,60.109
+strong,4,"BHHH, then Newton",True,38.43,3.3,42.306,52.393
+moderate_weak,4,Trust-region Newton,True,41.25,2.89,44.68,50.867
+moderate_weak,4,"Quasi-Newton, unscaled, then Newton",True,162.14,1.71,164.527,171.242
+moderate_weak,4,"Quasi-Newton, scaled, then Newton",True,57.46,2.58,60.553,65.648
+moderate_weak,4,"Newton, joint warm-up",True,38.01,2.78,41.344,46.544
+moderate_weak,4,"BHHH, then Newton",True,30.19,2.44,33.127,38.718
+moderate_weak,4,Plug-in,True,15.28,9.62,25.392,31.079
+moderate_weak,4,"Newton, sequential start",True,36.22,2.68,39.308,45.147
+moderate,5,"Quasi-Newton, unscaled, then Newton",True,124.92,1.9,127.388,133.39
+moderate,5,"Newton, sequential start",True,34.59,2.84,37.924,44.45
+moderate,5,"Newton, joint warm-up",True,40.24,2.67,43.371,49.38
+moderate,5,Trust-region Newton,True,35.65,2.61,38.665,44.437
+moderate,5,Plug-in,True,16.04,12.47,29.111,35.094
+moderate,5,"BHHH, then Newton",True,41.45,3.03,44.921,50.982
+moderate,5,"Quasi-Newton, scaled, then Newton",True,82.95,6.78,90.302,109.779
+strong,5,Trust-region Newton,True,75.72,6.01,83.123,108.862
+strong,5,Plug-in,True,38.76,23.73,63.717,84.935
+strong,5,"Quasi-Newton, scaled, then Newton",True,61.76,2.83,65.679,75.099
+strong,5,"BHHH, then Newton",True,32.98,2.44,35.993,42.127
+strong,5,"Quasi-Newton, unscaled, then Newton",True,122.75,2.71,125.921,132.175
+strong,5,"Newton, sequential start",True,34.4,2.89,37.764,43.444
+strong,5,"Newton, joint warm-up",True,75.4,5.67,81.864,93.893
+moderate_weak,5,"BHHH, then Newton",True,73.94,5.73,80.793,100.799
+moderate_weak,5,"Newton, sequential start",True,88.71,5.4,95.786,138.356
+moderate_weak,5,Trust-region Newton,True,68.55,4.85,75.111,115.235
+moderate_weak,5,"Newton, joint warm-up",True,62.66,5.4,71.129,90.663
+moderate_weak,5,"Quasi-Newton, unscaled, then Newton",True,240.52,4.62,246.301,259.371
+moderate_weak,5,Plug-in,True,32.16,19.31,52.776,65.553
+moderate_weak,5,"Quasi-Newton, scaled, then Newton",True,94.33,5.9,101.579,115.911
+moderate,6,"Quasi-Newton, scaled, then Newton",True,107.62,6.06,115.042,128.283
+moderate,6,"BHHH, then Newton",True,222.87,2.3,226.259,238.02
+moderate,6,"Newton, joint warm-up",True,36.15,2.67,39.343,45.374
+moderate,6,"Newton, sequential start",True,33.27,2.66,36.423,42.127
+moderate,6,Trust-region Newton,True,33.99,2.63,37.071,42.131
+moderate,6,Plug-in,True,15.65,9.89,25.926,31.788
+moderate,6,"Quasi-Newton, unscaled, then Newton",True,141.98,2.95,145.478,152.562
+strong,6,Plug-in,True,15.72,11.28,27.621,33.495
+strong,6,"Newton, joint warm-up",True,34.96,2.41,37.955,43.545
+strong,6,Trust-region Newton,True,30.0,2.79,33.154,38.317
+strong,6,"Quasi-Newton, scaled, then Newton",True,52.07,2.49,54.97,60.315
+strong,6,"Quasi-Newton, unscaled, then Newton",True,116.79,2.62,119.996,125.119
+strong,6,"BHHH, then Newton",True,31.38,2.86,34.797,40.018
+strong,6,"Newton, sequential start",True,33.17,2.99,36.679,42.333
+moderate_weak,6,Plug-in,True,17.33,10.87,28.701,38.716
+moderate_weak,6,"Newton, joint warm-up",True,30.84,2.75,34.095,38.908
+moderate_weak,6,"Newton, sequential start",True,30.24,2.52,33.223,38.218
+moderate_weak,6,"Quasi-Newton, unscaled, then Newton",True,107.41,1.63,109.409,114.88
+moderate_weak,6,"BHHH, then Newton",True,22.19,3.09,25.764,31.778
+moderate_weak,6,Trust-region Newton,True,39.45,3.09,43.216,50.282
+moderate_weak,6,"Quasi-Newton, scaled, then Newton",True,35.76,1.98,38.325,43.842
+moderate,7,"Newton, sequential start",True,24.23,2.02,26.712,31.279
+moderate,7,Trust-region Newton,True,24.74,1.74,26.937,31.178
+moderate,7,"Quasi-Newton, scaled, then Newton",True,33.67,1.96,36.158,40.807
+moderate,7,"Newton, joint warm-up",True,22.66,1.94,25.095,29.858
+moderate,7,"BHHH, then Newton",True,20.8,1.78,23.085,28.151
+moderate,7,"Quasi-Newton, unscaled, then Newton",True,90.98,2.33,93.776,98.648
+moderate,7,Plug-in,True,9.82,5.51,15.798,20.315
+strong,7,"Quasi-Newton, unscaled, then Newton",True,82.72,2.0,85.317,90.697
+strong,7,Plug-in,True,11.92,6.72,19.172,24.427
+strong,7,"Quasi-Newton, scaled, then Newton",True,37.32,2.42,40.294,45.713
+strong,7,"Newton, sequential start",True,25.78,1.96,28.324,33.578
+strong,7,"Newton, joint warm-up",True,26.25,3.39,30.161,36.488
+strong,7,Trust-region Newton,True,38.83,1.92,41.356,50.786
+strong,7,"BHHH, then Newton",True,26.27,1.74,28.424,33.477
+moderate_weak,7,Trust-region Newton,True,42.64,3.32,46.492,53.593
+moderate_weak,7,"Newton, sequential start",True,42.51,3.58,46.634,55.239
+moderate_weak,7,"Quasi-Newton, unscaled, then Newton",True,203.2,2.89,206.602,222.809
+moderate_weak,7,"BHHH, then Newton",True,28.11,2.73,31.414,37.106
+moderate_weak,7,"Quasi-Newton, scaled, then Newton",True,53.64,2.49,56.606,62.74
+moderate_weak,7,"Newton, joint warm-up",True,35.21,2.39,37.996,42.748
+moderate_weak,7,Plug-in,True,16.44,10.14,27.176,33.098
+moderate,8,"BHHH, then Newton",True,30.36,2.5,33.439,38.412
+moderate,8,Trust-region Newton,True,37.74,3.17,41.484,46.359
+moderate,8,"Quasi-Newton, scaled, then Newton",True,49.6,2.45,52.557,57.799
+moderate,8,"Quasi-Newton, unscaled, then Newton",True,132.89,2.49,135.799,141.801
+moderate,8,Plug-in,True,16.39,9.59,26.504,35.505
+moderate,8,"Newton, sequential start",True,37.22,3.21,40.917,46.953
+moderate,8,"Newton, joint warm-up",True,36.54,2.4,39.495,44.746
+strong,8,Trust-region Newton,True,34.35,3.21,38.174,43.545
+strong,8,"Newton, joint warm-up",True,37.29,2.65,40.534,45.944
+strong,8,"BHHH, then Newton",True,29.95,2.63,32.955,37.919
+strong,8,Plug-in,True,16.66,9.3,26.526,32.994
+strong,8,"Newton, sequential start",True,36.25,2.45,39.15,44.158
+strong,8,"Quasi-Newton, unscaled, then Newton",True,121.47,2.54,124.356,130.387
+strong,8,"Quasi-Newton, scaled, then Newton",True,50.41,2.65,53.465,59.025
+moderate_weak,8,Plug-in,True,15.01,9.9,25.455,30.48
+moderate_weak,8,"Newton, sequential start",True,34.3,2.69,37.437,42.641
+moderate_weak,8,"Quasi-Newton, unscaled, then Newton",True,144.67,2.52,147.693,154.161
+moderate_weak,8,"Quasi-Newton, scaled, then Newton",True,49.94,2.37,52.792,58.03
+moderate_weak,8,Trust-region Newton,True,33.83,2.6,36.907,42.041
+moderate_weak,8,"Newton, joint warm-up",True,34.89,3.01,38.433,43.646
+moderate_weak,8,"BHHH, then Newton",True,35.55,2.8,39.008,48.242
+moderate,9,"Quasi-Newton, scaled, then Newton",True,49.53,2.43,52.422,57.797
+moderate,9,"Newton, sequential start",True,34.83,2.47,37.761,43.138
+moderate,9,Trust-region Newton,True,37.19,2.36,39.997,45.461
+moderate,9,"Quasi-Newton, unscaled, then Newton",True,127.96,2.46,130.812,136.493
+moderate,9,Plug-in,True,13.53,8.43,22.468,27.463
+moderate,9,"Newton, joint warm-up",True,35.54,3.69,39.679,45.434
+moderate,9,"BHHH, then Newton",True,26.02,2.22,28.851,32.982
+strong,9,"BHHH, then Newton",True,27.95,2.32,30.793,35.9
+strong,9,Plug-in,True,14.33,8.27,23.137,28.157
+strong,9,Trust-region Newton,True,37.57,3.28,41.396,47.236
+strong,9,"Newton, sequential start",True,37.28,2.49,40.321,45.73
+strong,9,"Quasi-Newton, scaled, then Newton",True,48.19,2.28,50.922,56.799
+strong,9,"Quasi-Newton, unscaled, then Newton",True,112.17,2.23,114.982,121.555
+strong,9,"Newton, joint warm-up",True,32.86,2.31,35.801,40.707
+moderate_weak,9,"Newton, sequential start",True,30.1,2.24,32.796,38.294
+moderate_weak,9,"Newton, joint warm-up",True,38.01,3.01,41.477,47.946
+moderate_weak,9,"BHHH, then Newton",True,34.75,3.1,38.364,45.32
+moderate_weak,9,"Quasi-Newton, scaled, then Newton",True,64.18,3.36,68.124,74.643
+moderate_weak,9,"Quasi-Newton, unscaled, then Newton",True,165.35,2.98,169.07,176.539
+moderate_weak,9,Trust-region Newton,True,26.42,1.6,28.522,33.395
+moderate_weak,9,Plug-in,True,10.62,6.11,17.076,21.222
+moderate,10,"Newton, sequential start",True,31.42,2.84,34.862,40.12
+moderate,10,"BHHH, then Newton",True,31.62,2.85,34.911,40.122
+moderate,10,Plug-in,True,15.27,9.51,25.188,30.777
+moderate,10,"Newton, joint warm-up",True,32.35,2.3,35.199,40.821
+moderate,10,"Quasi-Newton, scaled, then Newton",True,49.49,2.42,52.485,57.505
+moderate,10,"Quasi-Newton, unscaled, then Newton",True,143.45,2.41,146.474,151.661
+moderate,10,Trust-region Newton,True,32.17,2.33,34.929,39.736
+strong,10,"BHHH, then Newton",True,28.17,2.44,31.061,36.6
+strong,10,Plug-in,True,14.77,9.64,24.811,30.181
+strong,10,"Quasi-Newton, scaled, then Newton",True,49.7,2.68,52.934,58.188
+strong,10,"Newton, joint warm-up",True,33.64,2.7,36.832,45.661
+strong,10,"Newton, sequential start",True,33.66,2.35,36.583,41.524
+strong,10,"Quasi-Newton, unscaled, then Newton",True,119.41,2.6,122.532,128.036
+strong,10,Trust-region Newton,True,33.88,2.26,36.724,41.629
+moderate_weak,10,Plug-in,True,14.97,8.97,24.559,29.58
+moderate_weak,10,"BHHH, then Newton",True,27.45,2.56,30.529,35.092
+moderate_weak,10,"Quasi-Newton, unscaled, then Newton",True,127.53,2.18,130.276,135.664
+moderate_weak,10,"Newton, joint warm-up",True,29.8,2.07,32.481,36.804
+moderate_weak,10,"Quasi-Newton, scaled, then Newton",True,44.65,2.13,47.148,51.773
+moderate_weak,10,Trust-region Newton,True,30.71,2.06,33.236,38.084
+moderate_weak,10,"Newton, sequential start",True,32.86,2.36,35.693,40.411
